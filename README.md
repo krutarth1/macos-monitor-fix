@@ -9,7 +9,7 @@ Automatically fix monitor positions on macOS when they randomly reverse or swap.
 - Optionally runs automatically on login
 - Works with any monitor brand/model
 
-## Quick Start (For Your Friend)
+## Quick Start
 
 ### Step 1: Install Requirements
 

@@ -16,7 +16,7 @@ Automatically fix monitor positions on macOS when they randomly reverse or swap.
 Copy and paste this into Terminal:
 
 ```bash
-curl -o ~/install-monitor-fix.sh https://raw.githubusercontent.com/YOUR_USERNAME/monitor-fix/main/install-monitor-fix.sh
+curl -o ~/install-monitor-fix.sh https://raw.githubusercontent.com/krutarth1/monitor-fix/main/install-monitor-fix.sh
 chmod +x ~/install-monitor-fix.sh
 ~/install-monitor-fix.sh
 ```
@@ -37,7 +37,7 @@ brew install displayplacer
 2. Download and run the generator:
 
 ```bash
-curl -o ~/universal-monitor-fix.sh https://raw.githubusercontent.com/YOUR_USERNAME/monitor-fix/main/universal-monitor-fix.sh
+curl -o ~/universal-monitor-fix.sh https://raw.githubusercontent.com/krutarth1/monitor-fix/main/universal-monitor-fix.sh
 chmod +x ~/universal-monitor-fix.sh
 ~/universal-monitor-fix.sh
 ```
